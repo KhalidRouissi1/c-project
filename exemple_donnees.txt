@@ -1,0 +1,18 @@
+2
+Agrebi
+Hamza
+22 11 2000
+2
+Baccalauréat
+Licence Informatique
+15.5
+16.0
+Dupont
+Marie
+15 03 2002
+1
+Baccalauréat
+18.5
+17.5
+
+

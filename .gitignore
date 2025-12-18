@@ -1,0 +1,7 @@
+*.o
+gestion_apprenants
+*.dSYM/
+*.txt
+!exemple_donnees.txt
+
+
